@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![An image of @riya010107's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/riya010107)](https://holopin.io/@riya010107)
 <!--
 **Riya010107/riya010107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
